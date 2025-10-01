@@ -1,0 +1,4 @@
+27 ago.2025
+
+Treinamento de banco de dados realizados com a empresa Itix e palestra sobre SGBDs, e compartilhamento de experiência dos palestrantes em relação ao trabalho com as ferramentas na empresa.
+A atividade requerida foi realizada através do Sql Server Management Studio com auxilio dos funcionários da Itix e enviada posteriormente no Microsoft Teams.
